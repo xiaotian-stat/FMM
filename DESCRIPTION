@@ -1,0 +1,17 @@
+Package: FMM
+Type: Package
+Title: Bayesian Functional Mixed-Effects Models for Genome-Wide Association
+Version: 0.1.0
+Authors@R: c(person("Xiaotian", "Dai", email = "xdai12@ilstu.edu", role = c("aut", "cre")),
+    person("Guifang", "Fu", role = "aut"))
+Description: Fits Bayesian group shrinkage regressions for balanced bilevel
+    repeated functional measurements using additive and dominance genetic
+    effects, spline fixed effects, and functional principal component scores.
+    Provides computationally efficient Gibbs updates, marker screening, and
+    scalar fixed-effect comparisons using the same data and covariance setup.
+Depends: R (>= 4.0.0)
+Imports: Rcpp, stats, splines
+LinkingTo: Rcpp
+License: GPL-3
+Encoding: UTF-8
+NeedsCompilation: yes

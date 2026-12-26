@@ -1,0 +1,16 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.tar.gz
+*.Rcheck/
+results/
+Simulations/
+*.rds
+*.RDS
+simu*.csv
