@@ -1,3 +1,0 @@
-PASS: exact pooled pair-difference covariance identity
-PASS: reduced-space conditional mean/covariance match full-design Gaussian posterior
-PASS: marginal whitening equals inverse random-effect covariance
