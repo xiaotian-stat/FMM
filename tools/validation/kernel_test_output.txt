@@ -1,0 +1,5 @@
+All standalone C++ kernel tests passed.
+Synthetic coefficient-only kernel: n=100, groups=6000, d=5, 0.00433485 s/sweep
+Synthetic coefficient-only kernel: n=300, groups=6000, d=5, 0.0120234 s/sweep
+Synthetic coefficient-only kernel: n=100, groups=6000, d=1, 0.00103057 s/sweep
+Synthetic coefficient-only kernel: n=300, groups=6000, d=1, 0.00300849 s/sweep
