@@ -28,4 +28,6 @@ CIs <- CI(result, afterburnin = 1000)
 
 The `model` argument in `MFGWAS()` supports `"functional"` (default), `"scalar_genetic"` (scalar genetic effects), and `"scalar_all"` (all fixed effects scalar). Functional random effects are retained in all three models.
 
-For function arguments and additional utilities, use `?MFGWAS` or `help(package = "FMM")` in R.
+Citations:
+
+Dai, X. & Fu, G. (2027). Functional Mixed-effect Model for Bilevel Repeated Measurements.
