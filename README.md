@@ -1,30 +1,31 @@
 # FMM
 
-**Bayesian functional mixed-effects models for genome-wide association with bilevel repeated measurements**
+FMM is an R package for Bayesian functional mixed-effects modeling and genetic marker selection with bilevel repeated measurements.
 
-## Install locally
-
-Install R (4.0 or later), Rcpp, and a C++ toolchain appropriate for your
-platform (e.g., Xcode command-line tools on macOS or matching Rtools on Windows).
-
-In R:
-
-install.packages("remotes")
-remotes::install_github("xiaotian-stat/FMM")
-```
-
-## Example function calls
+## Installation
 
 ```r
+install.packages("remotes")
+remotes::install_github("xiaotian-stat/FMM")
 library(FMM)
-set.seed(2026)
-
-# Main function
-result <- MFGWAS(Y, X, Xc, afterburnin = 1000)
-# Select important markers
-SNP <- selectSNP(result, Y, X, Xc, afterburnin = 1000)
-# Obtain confidence intervals for effects
-CIs <- CI(result, afterburnin = 1000)
-am_CI <- CIs$am_CI
-dm_CI <- CIs$dm_CI
 ```
+
+A C++ compiler is required.
+
+## Main functions
+
+- `MFGWAS()` fits the Bayesian functional mixed-effects model.
+- `selectSNP()` returns the indices of selected genetic markers.
+- `CI()` computes posterior credible intervals for additive and dominance effect coefficients.
+
+```r
+result <- MFGWAS(Y, X, Xc, afterburnin = 1000, burnin = 1000)
+SNP <- selectSNP(result, Y, X, Xc, afterburnin = 1000)
+CIs <- CI(result, afterburnin = 1000)
+```
+
+`Y` contains balanced repeated response curves, `X` contains genotypes, and `Xc` contains covariates (or `NULL`).
+
+The `model` argument in `MFGWAS()` supports `"functional"` (default), `"scalar_genetic"` (scalar genetic effects), and `"scalar_all"` (all fixed effects scalar). Functional random effects are retained in all three models.
+
+For function arguments and additional utilities, use `?MFGWAS` or `help(package = "FMM")` in R.
