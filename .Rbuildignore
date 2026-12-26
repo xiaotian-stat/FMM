@@ -1,7 +1,4 @@
 ^\.github$
 ^\.gitignore$
-^tools$
 ^README\.md$
-^NEWS\.md$
-
 ^LICENSE$
